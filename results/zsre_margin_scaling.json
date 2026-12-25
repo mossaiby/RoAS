@@ -43,6 +43,7 @@
               "threshold": 0.605,
               "paraphrase_activation": 0.538,
               "paraphrase_retrieved_rejected": 0.004,
+              "paraphrase_wrong_record": 0.458,
               "rewrite_activation": 0.848,
               "neighborhood_false_activation": 0.0,
               "neighborhood_wrong_edit": 0.0
@@ -53,6 +54,7 @@
               "threshold": 0.605,
               "paraphrase_activation": 0.538,
               "paraphrase_retrieved_rejected": 0.004,
+              "paraphrase_wrong_record": 0.458,
               "rewrite_activation": 0.848,
               "neighborhood_false_activation": 0.0,
               "neighborhood_wrong_edit": 0.0
@@ -61,6 +63,7 @@
               "threshold": 0.43500000000000005,
               "paraphrase_activation": 0.542,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.458,
               "rewrite_activation": 0.848,
               "neighborhood_false_activation": 0.032,
               "neighborhood_wrong_edit": 0.0
@@ -69,6 +72,7 @@
               "threshold": 0.395,
               "paraphrase_activation": 0.542,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.458,
               "rewrite_activation": 0.848,
               "neighborhood_false_activation": 0.078,
               "neighborhood_wrong_edit": 0.0
@@ -79,6 +83,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.394,
               "paraphrase_retrieved_rejected": 0.148,
+              "paraphrase_wrong_record": 0.078,
               "rewrite_activation": 0.516,
               "neighborhood_false_activation": 0.092,
               "neighborhood_wrong_edit": 0.0
@@ -89,6 +94,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.394,
               "paraphrase_retrieved_rejected": 0.148,
+              "paraphrase_wrong_record": 0.078,
               "rewrite_activation": 0.516,
               "neighborhood_false_activation": 0.092,
               "neighborhood_wrong_edit": 0.0
@@ -97,6 +103,7 @@
               "threshold": 0.12,
               "paraphrase_activation": 0.364,
               "paraphrase_retrieved_rejected": 0.178,
+              "paraphrase_wrong_record": 0.028,
               "rewrite_activation": 0.424,
               "neighborhood_false_activation": 0.022,
               "neighborhood_wrong_edit": 0.0
@@ -105,6 +112,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.394,
               "paraphrase_retrieved_rejected": 0.148,
+              "paraphrase_wrong_record": 0.078,
               "rewrite_activation": 0.516,
               "neighborhood_false_activation": 0.092,
               "neighborhood_wrong_edit": 0.0
@@ -126,6 +134,7 @@
               "threshold": 0.545,
               "paraphrase_activation": 0.521,
               "paraphrase_retrieved_rejected": 0.001,
+              "paraphrase_wrong_record": 0.478,
               "rewrite_activation": 0.832,
               "neighborhood_false_activation": 0.007,
               "neighborhood_wrong_edit": 0.0
@@ -136,6 +145,7 @@
               "threshold": 0.605,
               "paraphrase_activation": 0.519,
               "paraphrase_retrieved_rejected": 0.003,
+              "paraphrase_wrong_record": 0.477,
               "rewrite_activation": 0.832,
               "neighborhood_false_activation": 0.001,
               "neighborhood_wrong_edit": 0.0
@@ -144,6 +154,7 @@
               "threshold": 0.44000000000000006,
               "paraphrase_activation": 0.522,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.478,
               "rewrite_activation": 0.832,
               "neighborhood_false_activation": 0.064,
               "neighborhood_wrong_edit": 0.0
@@ -152,6 +163,7 @@
               "threshold": 0.41500000000000004,
               "paraphrase_activation": 0.522,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.478,
               "rewrite_activation": 0.832,
               "neighborhood_false_activation": 0.096,
               "neighborhood_wrong_edit": 0.0
@@ -162,6 +174,7 @@
               "threshold": 0.085,
               "paraphrase_activation": 0.375,
               "paraphrase_retrieved_rejected": 0.147,
+              "paraphrase_wrong_record": 0.055,
               "rewrite_activation": 0.474,
               "neighborhood_false_activation": 0.071,
               "neighborhood_wrong_edit": 0.0
@@ -172,6 +185,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.384,
               "paraphrase_retrieved_rejected": 0.138,
+              "paraphrase_wrong_record": 0.071,
               "rewrite_activation": 0.497,
               "neighborhood_false_activation": 0.094,
               "neighborhood_wrong_edit": 0.0
@@ -180,6 +194,7 @@
               "threshold": 0.095,
               "paraphrase_activation": 0.368,
               "paraphrase_retrieved_rejected": 0.154,
+              "paraphrase_wrong_record": 0.047,
               "rewrite_activation": 0.45,
               "neighborhood_false_activation": 0.059,
               "neighborhood_wrong_edit": 0.0
@@ -188,6 +203,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.384,
               "paraphrase_retrieved_rejected": 0.138,
+              "paraphrase_wrong_record": 0.071,
               "rewrite_activation": 0.497,
               "neighborhood_false_activation": 0.094,
               "neighborhood_wrong_edit": 0.0
@@ -209,6 +225,7 @@
               "threshold": 0.67,
               "paraphrase_activation": 0.542,
               "paraphrase_retrieved_rejected": 0.004,
+              "paraphrase_wrong_record": 0.4495,
               "rewrite_activation": 0.859,
               "neighborhood_false_activation": 0.0,
               "neighborhood_wrong_edit": 0.0
@@ -219,6 +236,7 @@
               "threshold": 0.605,
               "paraphrase_activation": 0.544,
               "paraphrase_retrieved_rejected": 0.002,
+              "paraphrase_wrong_record": 0.453,
               "rewrite_activation": 0.859,
               "neighborhood_false_activation": 0.001,
               "neighborhood_wrong_edit": 0.0
@@ -227,6 +245,7 @@
               "threshold": 0.49,
               "paraphrase_activation": 0.546,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.454,
               "rewrite_activation": 0.859,
               "neighborhood_false_activation": 0.0315,
               "neighborhood_wrong_edit": 0.0
@@ -235,6 +254,7 @@
               "threshold": 0.44500000000000006,
               "paraphrase_activation": 0.546,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.454,
               "rewrite_activation": 0.859,
               "neighborhood_false_activation": 0.0785,
               "neighborhood_wrong_edit": 0.0
@@ -245,6 +265,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.4025,
               "paraphrase_retrieved_rejected": 0.1435,
+              "paraphrase_wrong_record": 0.066,
               "rewrite_activation": 0.5195,
               "neighborhood_false_activation": 0.0915,
               "neighborhood_wrong_edit": 0.0
@@ -255,6 +276,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.4025,
               "paraphrase_retrieved_rejected": 0.1435,
+              "paraphrase_wrong_record": 0.066,
               "rewrite_activation": 0.5195,
               "neighborhood_false_activation": 0.0915,
               "neighborhood_wrong_edit": 0.0
@@ -263,6 +285,7 @@
               "threshold": 0.10250000000000001,
               "paraphrase_activation": 0.38,
               "paraphrase_retrieved_rejected": 0.166,
+              "paraphrase_wrong_record": 0.0355,
               "rewrite_activation": 0.4575,
               "neighborhood_false_activation": 0.0415,
               "neighborhood_wrong_edit": 0.0
@@ -271,6 +294,7 @@
               "threshold": 0.0725,
               "paraphrase_activation": 0.4055,
               "paraphrase_retrieved_rejected": 0.1405,
+              "paraphrase_wrong_record": 0.0725,
               "rewrite_activation": 0.531,
               "neighborhood_false_activation": 0.098,
               "neighborhood_wrong_edit": 0.0
@@ -292,6 +316,7 @@
               "threshold": 0.64,
               "paraphrase_activation": 0.5466,
               "paraphrase_retrieved_rejected": 0.003,
+              "paraphrase_wrong_record": 0.4488,
               "rewrite_activation": 0.867,
               "neighborhood_false_activation": 0.0038,
               "neighborhood_wrong_edit": 0.0
@@ -302,6 +327,7 @@
               "threshold": 0.605,
               "paraphrase_activation": 0.548,
               "paraphrase_retrieved_rejected": 0.0016,
+              "paraphrase_wrong_record": 0.4496,
               "rewrite_activation": 0.8674,
               "neighborhood_false_activation": 0.0074,
               "neighborhood_wrong_edit": 0.0
@@ -310,6 +336,7 @@
               "threshold": 0.515,
               "paraphrase_activation": 0.5494,
               "paraphrase_retrieved_rejected": 0.0002,
+              "paraphrase_wrong_record": 0.4502,
               "rewrite_activation": 0.8674,
               "neighborhood_false_activation": 0.0518,
               "neighborhood_wrong_edit": 0.0
@@ -318,6 +345,7 @@
               "threshold": 0.475,
               "paraphrase_activation": 0.5496,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.4504,
               "rewrite_activation": 0.8674,
               "neighborhood_false_activation": 0.0976,
               "neighborhood_wrong_edit": 0.0
@@ -328,6 +356,7 @@
               "threshold": 0.0625,
               "paraphrase_activation": 0.4254,
               "paraphrase_retrieved_rejected": 0.1242,
+              "paraphrase_wrong_record": 0.0952,
               "rewrite_activation": 0.5714,
               "neighborhood_false_activation": 0.1166,
               "neighborhood_wrong_edit": 0.0
@@ -338,6 +367,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.413,
               "paraphrase_retrieved_rejected": 0.1366,
+              "paraphrase_wrong_record": 0.0708,
               "rewrite_activation": 0.534,
               "neighborhood_false_activation": 0.0842,
               "neighborhood_wrong_edit": 0.0
@@ -346,6 +376,7 @@
               "threshold": 0.08750000000000001,
               "paraphrase_activation": 0.4046,
               "paraphrase_retrieved_rejected": 0.145,
+              "paraphrase_wrong_record": 0.0554,
               "rewrite_activation": 0.5002,
               "neighborhood_false_activation": 0.0622,
               "neighborhood_wrong_edit": 0.0
@@ -354,6 +385,7 @@
               "threshold": 0.0625,
               "paraphrase_activation": 0.4254,
               "paraphrase_retrieved_rejected": 0.1242,
+              "paraphrase_wrong_record": 0.0952,
               "rewrite_activation": 0.5714,
               "neighborhood_false_activation": 0.1166,
               "neighborhood_wrong_edit": 0.0
@@ -375,6 +407,7 @@
               "threshold": 0.675,
               "paraphrase_activation": 0.5472222222222223,
               "paraphrase_retrieved_rejected": 0.0064444444444444445,
+              "paraphrase_wrong_record": 0.443,
               "rewrite_activation": 0.8656666666666667,
               "neighborhood_false_activation": 0.0033333333333333335,
               "neighborhood_wrong_edit": 0.0
@@ -385,6 +418,7 @@
               "threshold": 0.605,
               "paraphrase_activation": 0.5524444444444444,
               "paraphrase_retrieved_rejected": 0.0012222222222222222,
+              "paraphrase_wrong_record": 0.44555555555555554,
               "rewrite_activation": 0.8665555555555555,
               "neighborhood_false_activation": 0.010666666666666666,
               "neighborhood_wrong_edit": 0.0
@@ -393,6 +427,7 @@
               "threshold": 0.545,
               "paraphrase_activation": 0.5535555555555556,
               "paraphrase_retrieved_rejected": 0.00011111111111111112,
+              "paraphrase_wrong_record": 0.44622222222222224,
               "rewrite_activation": 0.8665555555555555,
               "neighborhood_false_activation": 0.03822222222222222,
               "neighborhood_wrong_edit": 0.0
@@ -401,6 +436,7 @@
               "threshold": 0.505,
               "paraphrase_activation": 0.5536666666666666,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.44633333333333336,
               "rewrite_activation": 0.8665555555555555,
               "neighborhood_false_activation": 0.09022222222222222,
               "neighborhood_wrong_edit": 0.0
@@ -411,6 +447,7 @@
               "threshold": 0.0575,
               "paraphrase_activation": 0.435,
               "paraphrase_retrieved_rejected": 0.11866666666666667,
+              "paraphrase_wrong_record": 0.11288888888888889,
               "rewrite_activation": 0.5973333333333334,
               "neighborhood_false_activation": 0.12844444444444444,
               "neighborhood_wrong_edit": 0.0
@@ -421,6 +458,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.41755555555555557,
               "paraphrase_retrieved_rejected": 0.1361111111111111,
+              "paraphrase_wrong_record": 0.0748888888888889,
               "rewrite_activation": 0.5408888888888889,
               "neighborhood_false_activation": 0.07022222222222223,
               "neighborhood_wrong_edit": 0.0
@@ -429,6 +467,7 @@
               "threshold": 0.095,
               "paraphrase_activation": 0.40255555555555556,
               "paraphrase_retrieved_rejected": 0.1511111111111111,
+              "paraphrase_wrong_record": 0.048,
               "rewrite_activation": 0.4908888888888889,
               "neighborhood_false_activation": 0.041555555555555554,
               "neighborhood_wrong_edit": 0.0
@@ -437,6 +476,7 @@
               "threshold": 0.07,
               "paraphrase_activation": 0.42144444444444445,
               "paraphrase_retrieved_rejected": 0.1322222222222222,
+              "paraphrase_wrong_record": 0.08433333333333333,
               "rewrite_activation": 0.5557777777777778,
               "neighborhood_false_activation": 0.08455555555555555,
               "neighborhood_wrong_edit": 0.0
@@ -460,6 +500,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.968,
               "paraphrase_retrieved_rejected": 0.004,
+              "paraphrase_wrong_record": 0.028,
               "rewrite_activation": 0.99,
               "neighborhood_false_activation": 0.002,
               "neighborhood_wrong_edit": 0.0
@@ -470,6 +511,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.968,
               "paraphrase_retrieved_rejected": 0.004,
+              "paraphrase_wrong_record": 0.028,
               "rewrite_activation": 0.99,
               "neighborhood_false_activation": 0.002,
               "neighborhood_wrong_edit": 0.0
@@ -478,6 +520,7 @@
               "threshold": 0.44500000000000006,
               "paraphrase_activation": 0.972,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.028,
               "rewrite_activation": 0.99,
               "neighborhood_false_activation": 0.024,
               "neighborhood_wrong_edit": 0.0
@@ -486,6 +529,7 @@
               "threshold": 0.41000000000000003,
               "paraphrase_activation": 0.972,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.028,
               "rewrite_activation": 0.99,
               "neighborhood_false_activation": 0.068,
               "neighborhood_wrong_edit": 0.0
@@ -496,6 +540,7 @@
               "threshold": 0.1075,
               "paraphrase_activation": 0.924,
               "paraphrase_retrieved_rejected": 0.048,
+              "paraphrase_wrong_record": 0.004,
               "rewrite_activation": 0.956,
               "neighborhood_false_activation": 0.072,
               "neighborhood_wrong_edit": 0.0
@@ -506,6 +551,7 @@
               "threshold": 0.1075,
               "paraphrase_activation": 0.924,
               "paraphrase_retrieved_rejected": 0.048,
+              "paraphrase_wrong_record": 0.004,
               "rewrite_activation": 0.956,
               "neighborhood_false_activation": 0.072,
               "neighborhood_wrong_edit": 0.0
@@ -514,6 +560,7 @@
               "threshold": 0.115,
               "paraphrase_activation": 0.918,
               "paraphrase_retrieved_rejected": 0.054,
+              "paraphrase_wrong_record": 0.002,
               "rewrite_activation": 0.952,
               "neighborhood_false_activation": 0.056,
               "neighborhood_wrong_edit": 0.0
@@ -522,6 +569,7 @@
               "threshold": 0.085,
               "paraphrase_activation": 0.934,
               "paraphrase_retrieved_rejected": 0.038,
+              "paraphrase_wrong_record": 0.008,
               "rewrite_activation": 0.97,
               "neighborhood_false_activation": 0.108,
               "neighborhood_wrong_edit": 0.0
@@ -543,6 +591,7 @@
               "threshold": 0.585,
               "paraphrase_activation": 0.933,
               "paraphrase_retrieved_rejected": 0.008,
+              "paraphrase_wrong_record": 0.058,
               "rewrite_activation": 0.986,
               "neighborhood_false_activation": 0.003,
               "neighborhood_wrong_edit": 0.0
@@ -553,6 +602,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.938,
               "paraphrase_retrieved_rejected": 0.003,
+              "paraphrase_wrong_record": 0.058,
               "rewrite_activation": 0.986,
               "neighborhood_false_activation": 0.005,
               "neighborhood_wrong_edit": 0.0
@@ -561,6 +611,7 @@
               "threshold": 0.44500000000000006,
               "paraphrase_activation": 0.941,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.059,
               "rewrite_activation": 0.987,
               "neighborhood_false_activation": 0.056,
               "neighborhood_wrong_edit": 0.0
@@ -569,6 +620,7 @@
               "threshold": 0.42000000000000004,
               "paraphrase_activation": 0.941,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.059,
               "rewrite_activation": 0.987,
               "neighborhood_false_activation": 0.102,
               "neighborhood_wrong_edit": 0.0
@@ -579,6 +631,7 @@
               "threshold": 0.115,
               "paraphrase_activation": 0.847,
               "paraphrase_retrieved_rejected": 0.094,
+              "paraphrase_wrong_record": 0.007,
               "rewrite_activation": 0.901,
               "neighborhood_false_activation": 0.051,
               "neighborhood_wrong_edit": 0.0
@@ -589,6 +642,7 @@
               "threshold": 0.1075,
               "paraphrase_activation": 0.854,
               "paraphrase_retrieved_rejected": 0.087,
+              "paraphrase_wrong_record": 0.008,
               "rewrite_activation": 0.908,
               "neighborhood_false_activation": 0.055,
               "neighborhood_wrong_edit": 0.0
@@ -597,6 +651,7 @@
               "threshold": 0.11,
               "paraphrase_activation": 0.852,
               "paraphrase_retrieved_rejected": 0.089,
+              "paraphrase_wrong_record": 0.007,
               "rewrite_activation": 0.907,
               "neighborhood_false_activation": 0.052,
               "neighborhood_wrong_edit": 0.0
@@ -605,6 +660,7 @@
               "threshold": 0.08,
               "paraphrase_activation": 0.875,
               "paraphrase_retrieved_rejected": 0.066,
+              "paraphrase_wrong_record": 0.015,
               "rewrite_activation": 0.938,
               "neighborhood_false_activation": 0.111,
               "neighborhood_wrong_edit": 0.0
@@ -626,6 +682,7 @@
               "threshold": 0.61,
               "paraphrase_activation": 0.873,
               "paraphrase_retrieved_rejected": 0.007,
+              "paraphrase_wrong_record": 0.1185,
               "rewrite_activation": 0.972,
               "neighborhood_false_activation": 0.006,
               "neighborhood_wrong_edit": 0.0
@@ -636,6 +693,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.8775,
               "paraphrase_retrieved_rejected": 0.0025,
+              "paraphrase_wrong_record": 0.1195,
               "rewrite_activation": 0.972,
               "neighborhood_false_activation": 0.0115,
               "neighborhood_wrong_edit": 0.0
@@ -644,6 +702,7 @@
               "threshold": 0.49,
               "paraphrase_activation": 0.8795,
               "paraphrase_retrieved_rejected": 0.0005,
+              "paraphrase_wrong_record": 0.12,
               "rewrite_activation": 0.9725,
               "neighborhood_false_activation": 0.0425,
               "neighborhood_wrong_edit": 0.0
@@ -652,6 +711,7 @@
               "threshold": 0.45000000000000007,
               "paraphrase_activation": 0.88,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.12,
               "rewrite_activation": 0.9725,
               "neighborhood_false_activation": 0.0845,
               "neighborhood_wrong_edit": 0.0
@@ -662,6 +722,7 @@
               "threshold": 0.12,
               "paraphrase_activation": 0.759,
               "paraphrase_retrieved_rejected": 0.121,
+              "paraphrase_wrong_record": 0.0105,
               "rewrite_activation": 0.8185,
               "neighborhood_false_activation": 0.0495,
               "neighborhood_wrong_edit": 0.0
@@ -672,6 +733,7 @@
               "threshold": 0.1075,
               "paraphrase_activation": 0.7695,
               "paraphrase_retrieved_rejected": 0.1105,
+              "paraphrase_wrong_record": 0.0115,
               "rewrite_activation": 0.8345,
               "neighborhood_false_activation": 0.064,
               "neighborhood_wrong_edit": 0.0
@@ -680,6 +742,7 @@
               "threshold": 0.11,
               "paraphrase_activation": 0.7675,
               "paraphrase_retrieved_rejected": 0.1125,
+              "paraphrase_wrong_record": 0.0115,
               "rewrite_activation": 0.832,
               "neighborhood_false_activation": 0.0615,
               "neighborhood_wrong_edit": 0.0
@@ -688,6 +751,7 @@
               "threshold": 0.0825,
               "paraphrase_activation": 0.7895,
               "paraphrase_retrieved_rejected": 0.0905,
+              "paraphrase_wrong_record": 0.021,
               "rewrite_activation": 0.8725,
               "neighborhood_false_activation": 0.1135,
               "neighborhood_wrong_edit": 0.0
@@ -709,6 +773,7 @@
               "threshold": 0.635,
               "paraphrase_activation": 0.7702,
               "paraphrase_retrieved_rejected": 0.0102,
+              "paraphrase_wrong_record": 0.2174,
               "rewrite_activation": 0.9482,
               "neighborhood_false_activation": 0.0038,
               "neighborhood_wrong_edit": 0.0
@@ -719,6 +784,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.7794,
               "paraphrase_retrieved_rejected": 0.001,
+              "paraphrase_wrong_record": 0.2194,
               "rewrite_activation": 0.9486,
               "neighborhood_false_activation": 0.0266,
               "neighborhood_wrong_edit": 0.0
@@ -727,6 +793,7 @@
               "threshold": 0.52,
               "paraphrase_activation": 0.7796,
               "paraphrase_retrieved_rejected": 0.0008,
+              "paraphrase_wrong_record": 0.2194,
               "rewrite_activation": 0.9488,
               "neighborhood_false_activation": 0.049,
               "neighborhood_wrong_edit": 0.0
@@ -735,6 +802,7 @@
               "threshold": 0.48,
               "paraphrase_activation": 0.7802,
               "paraphrase_retrieved_rejected": 0.0002,
+              "paraphrase_wrong_record": 0.2196,
               "rewrite_activation": 0.9488,
               "neighborhood_false_activation": 0.0996,
               "neighborhood_wrong_edit": 0.0
@@ -745,6 +813,7 @@
               "threshold": 0.0825,
               "paraphrase_activation": 0.6526,
               "paraphrase_retrieved_rejected": 0.1278,
+              "paraphrase_wrong_record": 0.0388,
               "rewrite_activation": 0.7562,
               "neighborhood_false_activation": 0.0814,
               "neighborhood_wrong_edit": 0.0
@@ -755,6 +824,7 @@
               "threshold": 0.1075,
               "paraphrase_activation": 0.6288,
               "paraphrase_retrieved_rejected": 0.1516,
+              "paraphrase_wrong_record": 0.0204,
               "rewrite_activation": 0.7098,
               "neighborhood_false_activation": 0.0382,
               "neighborhood_wrong_edit": 0.0
@@ -763,6 +833,7 @@
               "threshold": 0.1,
               "paraphrase_activation": 0.6352,
               "paraphrase_retrieved_rejected": 0.1452,
+              "paraphrase_wrong_record": 0.0258,
               "rewrite_activation": 0.722,
               "neighborhood_false_activation": 0.051,
               "neighborhood_wrong_edit": 0.0
@@ -771,6 +842,7 @@
               "threshold": 0.0775,
               "paraphrase_activation": 0.6566,
               "paraphrase_retrieved_rejected": 0.1238,
+              "paraphrase_wrong_record": 0.0432,
               "rewrite_activation": 0.7654,
               "neighborhood_false_activation": 0.0908,
               "neighborhood_wrong_edit": 0.0
@@ -792,6 +864,7 @@
               "threshold": 0.65,
               "paraphrase_activation": 0.6827777777777778,
               "paraphrase_retrieved_rejected": 0.007333333333333333,
+              "paraphrase_wrong_record": 0.30733333333333335,
               "rewrite_activation": 0.9211111111111111,
               "neighborhood_false_activation": 0.004,
               "neighborhood_wrong_edit": 0.0
@@ -802,6 +875,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.6894444444444444,
               "paraphrase_retrieved_rejected": 0.0006666666666666666,
+              "paraphrase_wrong_record": 0.30966666666666665,
               "rewrite_activation": 0.9214444444444444,
               "neighborhood_false_activation": 0.03722222222222222,
               "neighborhood_wrong_edit": 0.0
@@ -810,6 +884,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.6894444444444444,
               "paraphrase_retrieved_rejected": 0.0006666666666666666,
+              "paraphrase_wrong_record": 0.30966666666666665,
               "rewrite_activation": 0.9214444444444444,
               "neighborhood_false_activation": 0.03722222222222222,
               "neighborhood_wrong_edit": 0.0
@@ -818,6 +893,7 @@
               "threshold": 0.51,
               "paraphrase_activation": 0.6897777777777778,
               "paraphrase_retrieved_rejected": 0.0003333333333333333,
+              "paraphrase_wrong_record": 0.3098888888888889,
               "rewrite_activation": 0.9215555555555556,
               "neighborhood_false_activation": 0.08233333333333333,
               "neighborhood_wrong_edit": 0.0
@@ -828,6 +904,7 @@
               "threshold": 0.0725,
               "paraphrase_activation": 0.5613333333333334,
               "paraphrase_retrieved_rejected": 0.12877777777777777,
+              "paraphrase_wrong_record": 0.06377777777777778,
               "rewrite_activation": 0.6844444444444444,
               "neighborhood_false_activation": 0.09688888888888889,
               "neighborhood_wrong_edit": 0.0
@@ -838,6 +915,7 @@
               "threshold": 0.1075,
               "paraphrase_activation": 0.5272222222222223,
               "paraphrase_retrieved_rejected": 0.1628888888888889,
+              "paraphrase_wrong_record": 0.030555555555555555,
               "rewrite_activation": 0.6097777777777778,
               "neighborhood_false_activation": 0.034555555555555555,
               "neighborhood_wrong_edit": 0.0
@@ -846,6 +924,7 @@
               "threshold": 0.11,
               "paraphrase_activation": 0.5246666666666666,
               "paraphrase_retrieved_rejected": 0.16544444444444445,
+              "paraphrase_wrong_record": 0.029444444444444443,
               "rewrite_activation": 0.6068888888888889,
               "neighborhood_false_activation": 0.030444444444444444,
               "neighborhood_wrong_edit": 0.0
@@ -854,6 +933,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.5571111111111111,
               "paraphrase_retrieved_rejected": 0.133,
+              "paraphrase_wrong_record": 0.060222222222222226,
               "rewrite_activation": 0.6778888888888889,
               "neighborhood_false_activation": 0.08755555555555555,
               "neighborhood_wrong_edit": 0.0
@@ -877,6 +957,7 @@
               "threshold": 0.62,
               "paraphrase_activation": 0.952,
               "paraphrase_retrieved_rejected": 0.018,
+              "paraphrase_wrong_record": 0.03,
               "rewrite_activation": 0.994,
               "neighborhood_false_activation": 0.0,
               "neighborhood_wrong_edit": 0.0
@@ -887,6 +968,7 @@
               "threshold": 0.62,
               "paraphrase_activation": 0.952,
               "paraphrase_retrieved_rejected": 0.018,
+              "paraphrase_wrong_record": 0.03,
               "rewrite_activation": 0.994,
               "neighborhood_false_activation": 0.0,
               "neighborhood_wrong_edit": 0.0
@@ -895,6 +977,7 @@
               "threshold": 0.41500000000000004,
               "paraphrase_activation": 0.97,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.03,
               "rewrite_activation": 0.994,
               "neighborhood_false_activation": 0.088,
               "neighborhood_wrong_edit": 0.0
@@ -903,6 +986,7 @@
               "threshold": 0.39,
               "paraphrase_activation": 0.97,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.03,
               "rewrite_activation": 0.994,
               "neighborhood_false_activation": 0.134,
               "neighborhood_wrong_edit": 0.0
@@ -913,6 +997,7 @@
               "threshold": 0.155,
               "paraphrase_activation": 0.894,
               "paraphrase_retrieved_rejected": 0.076,
+              "paraphrase_wrong_record": 0.004,
               "rewrite_activation": 0.934,
               "neighborhood_false_activation": 0.024,
               "neighborhood_wrong_edit": 0.0
@@ -923,6 +1008,7 @@
               "threshold": 0.155,
               "paraphrase_activation": 0.894,
               "paraphrase_retrieved_rejected": 0.076,
+              "paraphrase_wrong_record": 0.004,
               "rewrite_activation": 0.934,
               "neighborhood_false_activation": 0.024,
               "neighborhood_wrong_edit": 0.0
@@ -931,6 +1017,7 @@
               "threshold": 0.115,
               "paraphrase_activation": 0.914,
               "paraphrase_retrieved_rejected": 0.056,
+              "paraphrase_wrong_record": 0.008,
               "rewrite_activation": 0.944,
               "neighborhood_false_activation": 0.048,
               "neighborhood_wrong_edit": 0.0
@@ -939,6 +1026,7 @@
               "threshold": 0.08,
               "paraphrase_activation": 0.926,
               "paraphrase_retrieved_rejected": 0.044,
+              "paraphrase_wrong_record": 0.01,
               "rewrite_activation": 0.956,
               "neighborhood_false_activation": 0.11,
               "neighborhood_wrong_edit": 0.0
@@ -960,6 +1048,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.94,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.06,
               "rewrite_activation": 0.993,
               "neighborhood_false_activation": 0.011,
               "neighborhood_wrong_edit": 0.0
@@ -970,6 +1059,7 @@
               "threshold": 0.62,
               "paraphrase_activation": 0.931,
               "paraphrase_retrieved_rejected": 0.009,
+              "paraphrase_wrong_record": 0.059,
               "rewrite_activation": 0.993,
               "neighborhood_false_activation": 0.0,
               "neighborhood_wrong_edit": 0.0
@@ -978,6 +1068,7 @@
               "threshold": 0.45499999999999996,
               "paraphrase_activation": 0.94,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.06,
               "rewrite_activation": 0.993,
               "neighborhood_false_activation": 0.057,
               "neighborhood_wrong_edit": 0.0
@@ -986,6 +1077,7 @@
               "threshold": 0.42500000000000004,
               "paraphrase_activation": 0.94,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.06,
               "rewrite_activation": 0.993,
               "neighborhood_false_activation": 0.096,
               "neighborhood_wrong_edit": 0.0
@@ -996,6 +1088,7 @@
               "threshold": 0.1575,
               "paraphrase_activation": 0.821,
               "paraphrase_retrieved_rejected": 0.119,
+              "paraphrase_wrong_record": 0.005,
               "rewrite_activation": 0.868,
               "neighborhood_false_activation": 0.017,
               "neighborhood_wrong_edit": 0.0
@@ -1006,6 +1099,7 @@
               "threshold": 0.155,
               "paraphrase_activation": 0.822,
               "paraphrase_retrieved_rejected": 0.118,
+              "paraphrase_wrong_record": 0.005,
               "rewrite_activation": 0.87,
               "neighborhood_false_activation": 0.017,
               "neighborhood_wrong_edit": 0.0
@@ -1014,6 +1108,7 @@
               "threshold": 0.1325,
               "paraphrase_activation": 0.837,
               "paraphrase_retrieved_rejected": 0.103,
+              "paraphrase_wrong_record": 0.006,
               "rewrite_activation": 0.889,
               "neighborhood_false_activation": 0.023,
               "neighborhood_wrong_edit": 0.0
@@ -1022,6 +1117,7 @@
               "threshold": 0.095,
               "paraphrase_activation": 0.868,
               "paraphrase_retrieved_rejected": 0.072,
+              "paraphrase_wrong_record": 0.013,
               "rewrite_activation": 0.919,
               "neighborhood_false_activation": 0.063,
               "neighborhood_wrong_edit": 0.0
@@ -1043,6 +1139,7 @@
               "threshold": 0.62,
               "paraphrase_activation": 0.877,
               "paraphrase_retrieved_rejected": 0.008,
+              "paraphrase_wrong_record": 0.1135,
               "rewrite_activation": 0.982,
               "neighborhood_false_activation": 0.0025,
               "neighborhood_wrong_edit": 0.0
@@ -1053,6 +1150,7 @@
               "threshold": 0.62,
               "paraphrase_activation": 0.877,
               "paraphrase_retrieved_rejected": 0.008,
+              "paraphrase_wrong_record": 0.1135,
               "rewrite_activation": 0.982,
               "neighborhood_false_activation": 0.0025,
               "neighborhood_wrong_edit": 0.0
@@ -1061,6 +1159,7 @@
               "threshold": 0.485,
               "paraphrase_activation": 0.8845,
               "paraphrase_retrieved_rejected": 0.0005,
+              "paraphrase_wrong_record": 0.115,
               "rewrite_activation": 0.982,
               "neighborhood_false_activation": 0.0505,
               "neighborhood_wrong_edit": 0.0
@@ -1069,6 +1168,7 @@
               "threshold": 0.45000000000000007,
               "paraphrase_activation": 0.885,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.115,
               "rewrite_activation": 0.982,
               "neighborhood_false_activation": 0.096,
               "neighborhood_wrong_edit": 0.0
@@ -1079,6 +1179,7 @@
               "threshold": 0.10250000000000001,
               "paraphrase_activation": 0.7855,
               "paraphrase_retrieved_rejected": 0.0995,
+              "paraphrase_wrong_record": 0.0175,
               "rewrite_activation": 0.8505,
               "neighborhood_false_activation": 0.064,
               "neighborhood_wrong_edit": 0.0
@@ -1089,6 +1190,7 @@
               "threshold": 0.155,
               "paraphrase_activation": 0.75,
               "paraphrase_retrieved_rejected": 0.135,
+              "paraphrase_wrong_record": 0.006,
               "rewrite_activation": 0.805,
               "neighborhood_false_activation": 0.0225,
               "neighborhood_wrong_edit": 0.0
@@ -1097,6 +1199,7 @@
               "threshold": 0.10250000000000001,
               "paraphrase_activation": 0.7855,
               "paraphrase_retrieved_rejected": 0.0995,
+              "paraphrase_wrong_record": 0.0175,
               "rewrite_activation": 0.8505,
               "neighborhood_false_activation": 0.064,
               "neighborhood_wrong_edit": 0.0
@@ -1105,6 +1208,7 @@
               "threshold": 0.0775,
               "paraphrase_activation": 0.804,
               "paraphrase_retrieved_rejected": 0.081,
+              "paraphrase_wrong_record": 0.0225,
               "rewrite_activation": 0.882,
               "neighborhood_false_activation": 0.109,
               "neighborhood_wrong_edit": 0.0
@@ -1126,6 +1230,7 @@
               "threshold": 0.64,
               "paraphrase_activation": 0.783,
               "paraphrase_retrieved_rejected": 0.0088,
+              "paraphrase_wrong_record": 0.2068,
               "rewrite_activation": 0.9532,
               "neighborhood_false_activation": 0.0022,
               "neighborhood_wrong_edit": 0.0
@@ -1136,6 +1241,7 @@
               "threshold": 0.62,
               "paraphrase_activation": 0.7862,
               "paraphrase_retrieved_rejected": 0.0056,
+              "paraphrase_wrong_record": 0.2074,
               "rewrite_activation": 0.9536,
               "neighborhood_false_activation": 0.0046,
               "neighborhood_wrong_edit": 0.0
@@ -1144,6 +1250,7 @@
               "threshold": 0.525,
               "paraphrase_activation": 0.7912,
               "paraphrase_retrieved_rejected": 0.0006,
+              "paraphrase_wrong_record": 0.2082,
               "rewrite_activation": 0.9538,
               "neighborhood_false_activation": 0.045,
               "neighborhood_wrong_edit": 0.0
@@ -1152,6 +1259,7 @@
               "threshold": 0.49,
               "paraphrase_activation": 0.7916,
               "paraphrase_retrieved_rejected": 0.0002,
+              "paraphrase_wrong_record": 0.2082,
               "rewrite_activation": 0.9538,
               "neighborhood_false_activation": 0.0822,
               "neighborhood_wrong_edit": 0.0
@@ -1162,6 +1270,7 @@
               "threshold": 0.095,
               "paraphrase_activation": 0.6578,
               "paraphrase_retrieved_rejected": 0.134,
+              "paraphrase_wrong_record": 0.03,
               "rewrite_activation": 0.7402,
               "neighborhood_false_activation": 0.0568,
               "neighborhood_wrong_edit": 0.0
@@ -1172,6 +1281,7 @@
               "threshold": 0.155,
               "paraphrase_activation": 0.6038,
               "paraphrase_retrieved_rejected": 0.188,
+              "paraphrase_wrong_record": 0.0086,
               "rewrite_activation": 0.6618,
               "neighborhood_false_activation": 0.0134,
               "neighborhood_wrong_edit": 0.0
@@ -1180,6 +1290,7 @@
               "threshold": 0.10250000000000001,
               "paraphrase_activation": 0.6506,
               "paraphrase_retrieved_rejected": 0.1412,
+              "paraphrase_wrong_record": 0.0262,
               "rewrite_activation": 0.7292,
               "neighborhood_false_activation": 0.0482,
               "neighborhood_wrong_edit": 0.0
@@ -1188,6 +1299,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.676,
               "paraphrase_retrieved_rejected": 0.1158,
+              "paraphrase_wrong_record": 0.0468,
               "rewrite_activation": 0.7778,
               "neighborhood_false_activation": 0.0978,
               "neighborhood_wrong_edit": 0.0
@@ -1209,6 +1321,7 @@
               "threshold": 0.6799999999999999,
               "paraphrase_activation": 0.6862222222222222,
               "paraphrase_retrieved_rejected": 0.01211111111111111,
+              "paraphrase_wrong_record": 0.2975555555555556,
               "rewrite_activation": 0.922,
               "neighborhood_false_activation": 0.0017777777777777779,
               "neighborhood_wrong_edit": 0.0
@@ -1219,6 +1332,7 @@
               "threshold": 0.62,
               "paraphrase_activation": 0.6954444444444444,
               "paraphrase_retrieved_rejected": 0.0028888888888888888,
+              "paraphrase_wrong_record": 0.301,
               "rewrite_activation": 0.9232222222222223,
               "neighborhood_false_activation": 0.007555555555555556,
               "neighborhood_wrong_edit": 0.0
@@ -1227,6 +1341,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.6978888888888889,
               "paraphrase_retrieved_rejected": 0.00044444444444444447,
+              "paraphrase_wrong_record": 0.3015555555555556,
               "rewrite_activation": 0.9233333333333333,
               "neighborhood_false_activation": 0.042222222222222223,
               "neighborhood_wrong_edit": 0.0
@@ -1235,6 +1350,7 @@
               "threshold": 0.505,
               "paraphrase_activation": 0.6981111111111111,
               "paraphrase_retrieved_rejected": 0.00022222222222222223,
+              "paraphrase_wrong_record": 0.3016666666666667,
               "rewrite_activation": 0.9233333333333333,
               "neighborhood_false_activation": 0.09988888888888889,
               "neighborhood_wrong_edit": 0.0
@@ -1245,6 +1361,7 @@
               "threshold": 0.0775,
               "paraphrase_activation": 0.5562222222222222,
               "paraphrase_retrieved_rejected": 0.1421111111111111,
+              "paraphrase_wrong_record": 0.056,
               "rewrite_activation": 0.6715555555555556,
               "neighborhood_false_activation": 0.08044444444444444,
               "neighborhood_wrong_edit": 0.0
@@ -1255,6 +1372,7 @@
               "threshold": 0.155,
               "paraphrase_activation": 0.4831111111111111,
               "paraphrase_retrieved_rejected": 0.21522222222222223,
+              "paraphrase_wrong_record": 0.011,
               "rewrite_activation": 0.5423333333333333,
               "neighborhood_false_activation": 0.011888888888888888,
               "neighborhood_wrong_edit": 0.0
@@ -1263,6 +1381,7 @@
               "threshold": 0.1,
               "paraphrase_activation": 0.5356666666666666,
               "paraphrase_retrieved_rejected": 0.16266666666666665,
+              "paraphrase_wrong_record": 0.035777777777777776,
               "rewrite_activation": 0.6217777777777778,
               "neighborhood_false_activation": 0.04511111111111111,
               "neighborhood_wrong_edit": 0.0
@@ -1271,6 +1390,7 @@
               "threshold": 0.0725,
               "paraphrase_activation": 0.561,
               "paraphrase_retrieved_rejected": 0.13733333333333334,
+              "paraphrase_wrong_record": 0.06344444444444444,
               "rewrite_activation": 0.6838888888888889,
               "neighborhood_false_activation": 0.092,
               "neighborhood_wrong_edit": 0.0
@@ -1294,6 +1414,7 @@
               "threshold": 0.535,
               "paraphrase_activation": 0.97,
               "paraphrase_retrieved_rejected": 0.002,
+              "paraphrase_wrong_record": 0.028,
               "rewrite_activation": 0.992,
               "neighborhood_false_activation": 0.01,
               "neighborhood_wrong_edit": 0.0
@@ -1304,6 +1425,7 @@
               "threshold": 0.535,
               "paraphrase_activation": 0.97,
               "paraphrase_retrieved_rejected": 0.002,
+              "paraphrase_wrong_record": 0.028,
               "rewrite_activation": 0.992,
               "neighborhood_false_activation": 0.01,
               "neighborhood_wrong_edit": 0.0
@@ -1312,6 +1434,7 @@
               "threshold": 0.44500000000000006,
               "paraphrase_activation": 0.972,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.028,
               "rewrite_activation": 0.992,
               "neighborhood_false_activation": 0.034,
               "neighborhood_wrong_edit": 0.0
@@ -1320,6 +1443,7 @@
               "threshold": 0.405,
               "paraphrase_activation": 0.972,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.028,
               "rewrite_activation": 0.992,
               "neighborhood_false_activation": 0.084,
               "neighborhood_wrong_edit": 0.0
@@ -1330,6 +1454,7 @@
               "threshold": 0.1525,
               "paraphrase_activation": 0.914,
               "paraphrase_retrieved_rejected": 0.058,
+              "paraphrase_wrong_record": 0.0,
               "rewrite_activation": 0.95,
               "neighborhood_false_activation": 0.022,
               "neighborhood_wrong_edit": 0.0
@@ -1340,6 +1465,7 @@
               "threshold": 0.1525,
               "paraphrase_activation": 0.914,
               "paraphrase_retrieved_rejected": 0.058,
+              "paraphrase_wrong_record": 0.0,
               "rewrite_activation": 0.95,
               "neighborhood_false_activation": 0.022,
               "neighborhood_wrong_edit": 0.0
@@ -1348,6 +1474,7 @@
               "threshold": 0.1125,
               "paraphrase_activation": 0.932,
               "paraphrase_retrieved_rejected": 0.04,
+              "paraphrase_wrong_record": 0.0,
               "rewrite_activation": 0.962,
               "neighborhood_false_activation": 0.056,
               "neighborhood_wrong_edit": 0.0
@@ -1356,6 +1483,7 @@
               "threshold": 0.0825,
               "paraphrase_activation": 0.944,
               "paraphrase_retrieved_rejected": 0.028,
+              "paraphrase_wrong_record": 0.01,
               "rewrite_activation": 0.972,
               "neighborhood_false_activation": 0.118,
               "neighborhood_wrong_edit": 0.0
@@ -1377,6 +1505,7 @@
               "threshold": 0.5700000000000001,
               "paraphrase_activation": 0.934,
               "paraphrase_retrieved_rejected": 0.009,
+              "paraphrase_wrong_record": 0.056,
               "rewrite_activation": 0.989,
               "neighborhood_false_activation": 0.011,
               "neighborhood_wrong_edit": 0.0
@@ -1387,6 +1516,7 @@
               "threshold": 0.535,
               "paraphrase_activation": 0.942,
               "paraphrase_retrieved_rejected": 0.001,
+              "paraphrase_wrong_record": 0.057,
               "rewrite_activation": 0.989,
               "neighborhood_false_activation": 0.02,
               "neighborhood_wrong_edit": 0.0
@@ -1395,6 +1525,7 @@
               "threshold": 0.45999999999999996,
               "paraphrase_activation": 0.943,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.057,
               "rewrite_activation": 0.989,
               "neighborhood_false_activation": 0.056,
               "neighborhood_wrong_edit": 0.0
@@ -1403,6 +1534,7 @@
               "threshold": 0.42500000000000004,
               "paraphrase_activation": 0.943,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.057,
               "rewrite_activation": 0.989,
               "neighborhood_false_activation": 0.098,
               "neighborhood_wrong_edit": 0.0
@@ -1413,6 +1545,7 @@
               "threshold": 0.13,
               "paraphrase_activation": 0.851,
               "paraphrase_retrieved_rejected": 0.092,
+              "paraphrase_wrong_record": 0.005,
               "rewrite_activation": 0.91,
               "neighborhood_false_activation": 0.032,
               "neighborhood_wrong_edit": 0.0
@@ -1423,6 +1556,7 @@
               "threshold": 0.1525,
               "paraphrase_activation": 0.833,
               "paraphrase_retrieved_rejected": 0.11,
+              "paraphrase_wrong_record": 0.002,
               "rewrite_activation": 0.896,
               "neighborhood_false_activation": 0.018,
               "neighborhood_wrong_edit": 0.0
@@ -1431,6 +1565,7 @@
               "threshold": 0.10250000000000001,
               "paraphrase_activation": 0.867,
               "paraphrase_retrieved_rejected": 0.076,
+              "paraphrase_wrong_record": 0.008,
               "rewrite_activation": 0.923,
               "neighborhood_false_activation": 0.06,
               "neighborhood_wrong_edit": 0.0
@@ -1439,6 +1574,7 @@
               "threshold": 0.0775,
               "paraphrase_activation": 0.891,
               "paraphrase_retrieved_rejected": 0.052,
+              "paraphrase_wrong_record": 0.013,
               "rewrite_activation": 0.937,
               "neighborhood_false_activation": 0.113,
               "neighborhood_wrong_edit": 0.0
@@ -1460,6 +1596,7 @@
               "threshold": 0.6,
               "paraphrase_activation": 0.886,
               "paraphrase_retrieved_rejected": 0.006,
+              "paraphrase_wrong_record": 0.1075,
               "rewrite_activation": 0.977,
               "neighborhood_false_activation": 0.007,
               "neighborhood_wrong_edit": 0.0
@@ -1470,6 +1607,7 @@
               "threshold": 0.535,
               "paraphrase_activation": 0.8905,
               "paraphrase_retrieved_rejected": 0.0015,
+              "paraphrase_wrong_record": 0.108,
               "rewrite_activation": 0.9775,
               "neighborhood_false_activation": 0.022,
               "neighborhood_wrong_edit": 0.0
@@ -1478,6 +1616,7 @@
               "threshold": 0.505,
               "paraphrase_activation": 0.892,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.108,
               "rewrite_activation": 0.9775,
               "neighborhood_false_activation": 0.0385,
               "neighborhood_wrong_edit": 0.0
@@ -1486,6 +1625,7 @@
               "threshold": 0.45999999999999996,
               "paraphrase_activation": 0.892,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.108,
               "rewrite_activation": 0.9775,
               "neighborhood_false_activation": 0.087,
               "neighborhood_wrong_edit": 0.0
@@ -1496,6 +1636,7 @@
               "threshold": 0.1075,
               "paraphrase_activation": 0.7865,
               "paraphrase_retrieved_rejected": 0.1055,
+              "paraphrase_wrong_record": 0.009,
               "rewrite_activation": 0.85,
               "neighborhood_false_activation": 0.05,
               "neighborhood_wrong_edit": 0.0
@@ -1506,6 +1647,7 @@
               "threshold": 0.1525,
               "paraphrase_activation": 0.75,
               "paraphrase_retrieved_rejected": 0.142,
+              "paraphrase_wrong_record": 0.0035,
               "rewrite_activation": 0.8155,
               "neighborhood_false_activation": 0.0175,
               "neighborhood_wrong_edit": 0.0
@@ -1514,6 +1656,7 @@
               "threshold": 0.1075,
               "paraphrase_activation": 0.7865,
               "paraphrase_retrieved_rejected": 0.1055,
+              "paraphrase_wrong_record": 0.009,
               "rewrite_activation": 0.85,
               "neighborhood_false_activation": 0.05,
               "neighborhood_wrong_edit": 0.0
@@ -1522,6 +1665,7 @@
               "threshold": 0.0825,
               "paraphrase_activation": 0.808,
               "paraphrase_retrieved_rejected": 0.084,
+              "paraphrase_wrong_record": 0.021,
               "rewrite_activation": 0.8785,
               "neighborhood_false_activation": 0.0935,
               "neighborhood_wrong_edit": 0.0
@@ -1543,6 +1687,7 @@
               "threshold": 0.615,
               "paraphrase_activation": 0.7776,
               "paraphrase_retrieved_rejected": 0.0056,
+              "paraphrase_wrong_record": 0.2152,
               "rewrite_activation": 0.9452,
               "neighborhood_false_activation": 0.0072,
               "neighborhood_wrong_edit": 0.0
@@ -1553,6 +1698,7 @@
               "threshold": 0.535,
               "paraphrase_activation": 0.7824,
               "paraphrase_retrieved_rejected": 0.0008,
+              "paraphrase_wrong_record": 0.2164,
               "rewrite_activation": 0.9454,
               "neighborhood_false_activation": 0.0436,
               "neighborhood_wrong_edit": 0.0
@@ -1561,6 +1707,7 @@
               "threshold": 0.52,
               "paraphrase_activation": 0.7824,
               "paraphrase_retrieved_rejected": 0.0008,
+              "paraphrase_wrong_record": 0.2166,
               "rewrite_activation": 0.9454,
               "neighborhood_false_activation": 0.0562,
               "neighborhood_wrong_edit": 0.0
@@ -1569,6 +1716,7 @@
               "threshold": 0.48,
               "paraphrase_activation": 0.7832,
               "paraphrase_retrieved_rejected": 0.0,
+              "paraphrase_wrong_record": 0.2166,
               "rewrite_activation": 0.9454,
               "neighborhood_false_activation": 0.1152,
               "neighborhood_wrong_edit": 0.0
@@ -1579,6 +1727,7 @@
               "threshold": 0.105,
               "paraphrase_activation": 0.6406,
               "paraphrase_retrieved_rejected": 0.1426,
+              "paraphrase_wrong_record": 0.0262,
               "rewrite_activation": 0.7204,
               "neighborhood_false_activation": 0.0504,
               "neighborhood_wrong_edit": 0.0
@@ -1589,6 +1738,7 @@
               "threshold": 0.1525,
               "paraphrase_activation": 0.5982,
               "paraphrase_retrieved_rejected": 0.185,
+              "paraphrase_wrong_record": 0.0088,
               "rewrite_activation": 0.6604,
               "neighborhood_false_activation": 0.0194,
               "neighborhood_wrong_edit": 0.0
@@ -1597,6 +1747,7 @@
               "threshold": 0.105,
               "paraphrase_activation": 0.6406,
               "paraphrase_retrieved_rejected": 0.1426,
+              "paraphrase_wrong_record": 0.0262,
               "rewrite_activation": 0.7204,
               "neighborhood_false_activation": 0.0504,
               "neighborhood_wrong_edit": 0.0
@@ -1605,6 +1756,7 @@
               "threshold": 0.08,
               "paraphrase_activation": 0.6612,
               "paraphrase_retrieved_rejected": 0.122,
+              "paraphrase_wrong_record": 0.0384,
               "rewrite_activation": 0.7596,
               "neighborhood_false_activation": 0.0894,
               "neighborhood_wrong_edit": 0.0
@@ -1626,6 +1778,7 @@
               "threshold": 0.67,
               "paraphrase_activation": 0.6825555555555556,
               "paraphrase_retrieved_rejected": 0.01,
+              "paraphrase_wrong_record": 0.3031111111111111,
               "rewrite_activation": 0.9172222222222223,
               "neighborhood_false_activation": 0.004666666666666667,
               "neighborhood_wrong_edit": 0.0
@@ -1636,6 +1789,7 @@
               "threshold": 0.535,
               "paraphrase_activation": 0.6921111111111111,
               "paraphrase_retrieved_rejected": 0.00044444444444444447,
+              "paraphrase_wrong_record": 0.30722222222222223,
               "rewrite_activation": 0.9176666666666666,
               "neighborhood_false_activation": 0.05655555555555555,
               "neighborhood_wrong_edit": 0.0
@@ -1644,6 +1798,7 @@
               "threshold": 0.55,
               "paraphrase_activation": 0.692,
               "paraphrase_retrieved_rejected": 0.0005555555555555556,
+              "paraphrase_wrong_record": 0.3071111111111111,
               "rewrite_activation": 0.9176666666666666,
               "neighborhood_false_activation": 0.042666666666666665,
               "neighborhood_wrong_edit": 0.0
@@ -1652,6 +1807,7 @@
               "threshold": 0.51,
               "paraphrase_activation": 0.6923333333333334,
               "paraphrase_retrieved_rejected": 0.00022222222222222223,
+              "paraphrase_wrong_record": 0.30733333333333335,
               "rewrite_activation": 0.9176666666666666,
               "neighborhood_false_activation": 0.09077777777777778,
               "neighborhood_wrong_edit": 0.0
@@ -1662,6 +1818,7 @@
               "threshold": 0.0675,
               "paraphrase_activation": 0.5664444444444444,
               "paraphrase_retrieved_rejected": 0.12611111111111112,
+              "paraphrase_wrong_record": 0.06844444444444445,
               "rewrite_activation": 0.6946666666666667,
               "neighborhood_false_activation": 0.12400000000000001,
               "neighborhood_wrong_edit": 0.00011111111111111112
@@ -1672,6 +1829,7 @@
               "threshold": 0.1525,
               "paraphrase_activation": 0.48833333333333334,
               "paraphrase_retrieved_rejected": 0.20422222222222222,
+              "paraphrase_wrong_record": 0.011222222222222222,
               "rewrite_activation": 0.5443333333333333,
               "neighborhood_false_activation": 0.016,
               "neighborhood_wrong_edit": 0.0
@@ -1680,6 +1838,7 @@
               "threshold": 0.10250000000000001,
               "paraphrase_activation": 0.5347777777777778,
               "paraphrase_retrieved_rejected": 0.15777777777777777,
+              "paraphrase_wrong_record": 0.033555555555555554,
               "rewrite_activation": 0.6195555555555555,
               "neighborhood_false_activation": 0.04522222222222222,
               "neighborhood_wrong_edit": 0.0
@@ -1688,6 +1847,7 @@
               "threshold": 0.075,
               "paraphrase_activation": 0.5577777777777778,
               "paraphrase_retrieved_rejected": 0.13477777777777777,
+              "paraphrase_wrong_record": 0.059444444444444446,
               "rewrite_activation": 0.6776666666666666,
               "neighborhood_false_activation": 0.0978888888888889,
               "neighborhood_wrong_edit": 0.00011111111111111112

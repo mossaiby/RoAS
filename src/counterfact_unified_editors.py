@@ -63,10 +63,11 @@ class NullAdaptor:
 class ReadAdaptor:
     """Gated atom-space read injected at the final hidden state (post ln_f), last position only."""
 
-    def __init__(self, model, encoder, key_texts, value_ids, theta, lam, temperature):
+    def __init__(self, model, encoder, key_texts, value_ids, theta, lam, temperature, gate="absolute"):
         self.encoder = encoder
         self.keys = encoder.encode(key_texts, convert_to_tensor=True, normalize_embeddings=True).to(DEVICE)
         self.values = model.get_input_embeddings().weight[torch.tensor(value_ids, device=DEVICE)].detach()
+        self.gate = gate   # "absolute": s1 >= theta; "margin": s1 - s2 >= theta
         self.theta, self.lam, self.temperature = theta, lam, temperature
         self.last_fired, self.last_distance, self._z = False, None, None
         self.handle = model.transformer.ln_f.register_forward_hook(self._hook)
@@ -75,9 +76,9 @@ class ReadAdaptor:
     def prepare(self, prompt: str):
         q = self.encoder.encode([prompt], convert_to_tensor=True, normalize_embeddings=True).to(DEVICE)
         sims = (q @ self.keys.T)[0]
-        top = sims.max().item()
-        self.last_distance = top
-        self.last_fired = top >= self.theta
+        s1, s2 = torch.topk(sims, 2).values.double().tolist()
+        self.last_distance = s1
+        self.last_fired = (s1 if self.gate == "absolute" else s1 - s2) >= self.theta
         self._z = (F.softmax(sims / self.temperature, dim=-1) @ self.values) if self.last_fired else None
 
     def _hook(self, module, inputs, output):
@@ -129,6 +130,9 @@ def main():
     p.add_argument("--model", default="gpt2")
     p.add_argument("--limit", type=int, default=500)
     p.add_argument("--theta", type=float, default=None, help="default: optimal_threshold from the calibration artifact")
+    p.add_argument("--gate", choices=("absolute", "margin"), default="absolute",
+                   help="margin: fire iff s1 - s2 >= gamma*, calibrated on records 500-999 "
+                        "(results/counterfact_margin_scaling.json); writes a separate _margin artifact")
     p.add_argument("--lambda-read", type=float, default=0.60)
     p.add_argument("--temperature", type=float, default=0.07)
     p.add_argument("--with-grace", action="store_true")
@@ -143,7 +147,10 @@ def main():
     torch.manual_seed(SEED)
     np.random.seed(SEED)
     theta = args.theta
-    if theta is None:
+    if theta is None and args.gate == "margin":
+        with open(os.path.join("results", "counterfact_margin_scaling.json"), encoding="utf-8") as f:
+            theta = float(json.load(f)["orderings"]["file_order"][0]["gates"]["margin"]["youden"]["threshold"])
+    elif theta is None:
         with open(CALIBRATION_PATH, encoding="utf-8") as f:
             theta = float(json.load(f)["optimal_threshold"])
 
@@ -177,7 +184,7 @@ def main():
         args.lambda_read = calibration["chosen_lambda"]
         print(f"Calibrated lambda_read = {args.lambda_read}")
 
-    results = {"model": args.model, "records": len(records), "theta": theta, "lambda_read": args.lambda_read,
+    results = {"model": args.model, "records": len(records), "gate": args.gate, "theta": theta, "lambda_read": args.lambda_read,
                "temperature": args.temperature, "scorer": "counterfact_grace_benchmark.evaluate_record",
                "lambda_calibration": calibration, "systems": {}}
 
@@ -191,7 +198,7 @@ def main():
         req = r["requested_rewrite"]
         key_texts.append(f"{req['prompt'].format(req['subject'])} {req['target_new']['str'].strip()}")
         value_ids.append(first_subtoken_id(tokenizer, req["target_new"]["str"]))
-    read = ReadAdaptor(model, encoder, key_texts, value_ids, theta, args.lambda_read, args.temperature)
+    read = ReadAdaptor(model, encoder, key_texts, value_ids, theta, args.lambda_read, args.temperature, args.gate)
     read_summary, read_records = run_system("read", model, tokenizer, records, read)
     read_summary["control_text_activation_rate"] = control_activation(read)
     read.remove()
@@ -208,7 +215,7 @@ def main():
         results["grace_layer"] = grace.EDIT_LAYER
 
     os.makedirs(OUT_DIR, exist_ok=True)
-    suffix = "_lambda_calibrated" if args.calibrate_lambda else ""
+    suffix = ("_margin" if args.gate == "margin" else "") + ("_lambda_calibrated" if args.calibrate_lambda else "")
     path = os.path.join("results", f"counterfact_unified_{args.model}{suffix}.json")
     for out in (path, os.path.join(OUT_DIR, os.path.basename(path))):
         with open(out, "w", encoding="utf-8") as f:

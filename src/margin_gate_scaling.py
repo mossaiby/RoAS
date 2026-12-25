@@ -37,6 +37,7 @@ Embeddings are computed once per dataset and cached in data/ (git-ignored).
 Usage (from the repository root):
     python src/margin_gate_scaling.py --dataset counterfact --orderings 3
     python src/margin_gate_scaling.py --dataset zsre --orderings 3
+    python src/margin_gate_scaling.py --dataset counterfact --orderings 3 --encoder BAAI/bge-base-en-v1.5
 
 Writes results/<dataset>_margin_scaling.json and
 results/details/<dataset>_margin_scaling_outputs/{<dataset>_margin_scaling.json, margin_scaling.png}.
@@ -65,6 +66,15 @@ ZSRE_PATH = os.path.join("data", "zsre_mem_eval.jsonl")
 # rome.baulab.info. Same fields: subject, src, pred, rephrase, alt, answers, loc, loc_ans, cond.
 ZSRE_URL = "https://huggingface.co/datasets/CrowdMind/ZsRE/resolve/main/test.jsonl"
 FA_TARGETS = (0.05, 0.10)
+MINILM = "sentence-transformers/all-MiniLM-L6-v2"
+# BGE similarities are higher than MiniLM's, so its absolute grid runs to 1.0 (same step).
+ABS_GRID = {"default": GRID, "bge": np.linspace(0.1, 1.0, 181)}
+_abs_grid = GRID
+
+
+def encoder_tag(encoder_name: str) -> str:
+    """Short name used in cache and output file names."""
+    return "minilm" if encoder_name == MINILM else encoder_name.split("/")[-1].split("-")[0].lower()
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
 
 
@@ -109,7 +119,7 @@ def duplicate_key(dataset: str, r: Dict):
 
 def embeddings(dataset: str, records: List[Dict], encoder_name: str):
     """Unit-normalized key embeddings [R, m] and query embeddings with per-query type/record."""
-    cache = os.path.join("data", f"{dataset}_minilm_embeddings.npz")
+    cache = os.path.join("data", f"{dataset}_{encoder_tag(encoder_name)}_embeddings.npz")
     keys, q_text, q_type, q_rec = [], [], [], []
     for i, r in enumerate(records):
         k, qs = record_texts(dataset, r)
@@ -158,7 +168,7 @@ def stat_of(sc: Dict, gate: str) -> np.ndarray:
 
 
 def calibrate(sc: Dict, gate: str):
-    grid = GRID if gate == "absolute" else MARGIN_GRID
+    grid = _abs_grid if gate == "absolute" else MARGIN_GRID
     labels = np.isin(sc["qtype"], ("rewrite", "paraphrase"))
     return youden_threshold(stat_of(sc, gate), labels, grid)
 
@@ -170,6 +180,7 @@ def operating_point(sc: Dict, gate: str, t: float) -> Dict:
         "threshold": float(t),
         "paraphrase_activation": r["paraphrase"]["activated_correct"],
         "paraphrase_retrieved_rejected": r["paraphrase"]["retrieved_rejected"],
+        "paraphrase_wrong_record": r["paraphrase"]["wrong_record_activated"],
         "rewrite_activation": r["rewrite"]["activated_correct"],
         "neighborhood_false_activation": neigh["false_activation_own_record"] + neigh["false_activation_other_record"],
         "neighborhood_wrong_edit": neigh["false_activation_own_record"],
@@ -178,7 +189,7 @@ def operating_point(sc: Dict, gate: str, t: float) -> Dict:
 
 def threshold_at_fa(sc: Dict, gate: str, target: float) -> float:
     """Smallest grid threshold whose neighborhood false activation is at most `target`."""
-    grid = GRID if gate == "absolute" else MARGIN_GRID
+    grid = _abs_grid if gate == "absolute" else MARGIN_GRID
     s = stat_of(sc, gate)[sc["qtype"] == "neighborhood"]
     for t in grid:
         if np.mean(s >= t) <= target:
@@ -249,6 +260,7 @@ def plot(result: Dict, path: str):
 
 
 def main():
+    global _abs_grid
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--dataset", choices=("counterfact", "zsre"), default="counterfact")
     p.add_argument("--encoder", default="sentence-transformers/all-MiniLM-L6-v2")
@@ -256,6 +268,9 @@ def main():
     p.add_argument("--orderings", type=int, default=0, help="number of random record orderings in addition to file order")
     args = p.parse_args()
     sizes = args.sizes or list(DEFAULT_SIZES[args.dataset])
+    tag = encoder_tag(args.encoder)
+    _abs_grid = ABS_GRID.get(tag, ABS_GRID["default"])
+    stem = args.dataset if tag == "minilm" else f"{args.dataset}_{tag}"
 
     records = load_counterfact(10 ** 9) if args.dataset == "counterfact" else load_zsre()
     if 2 * max(sizes) > len(records):
@@ -264,7 +279,7 @@ def main():
 
     result = {"config": {"dataset": args.dataset, "encoder": args.encoder, "records_available": len(records),
                          "sizes": sizes, "evaluation_store": "first N records of the ordering",
-                         "calibration_store": "next N records", "grid_absolute": [0.1, 0.9, 161],
+                         "calibration_store": "next N records", "grid_absolute": [float(_abs_grid[0]), float(_abs_grid[-1]), len(_abs_grid)],
                          "grid_margin": [0.0, 0.5, 201], "matched_fa_targets": list(FA_TARGETS)},
               "orderings": {}}
     orders = {"file_order": np.arange(len(records))}
@@ -274,8 +289,8 @@ def main():
         print(f"=== {args.dataset} / {name} ===")
         result["orderings"][name] = evaluate(args.dataset, emb, records, order, sizes)
 
-    out_dir = os.path.join("results", "details", f"{args.dataset}_margin_scaling_outputs")
-    summary = os.path.join("results", f"{args.dataset}_margin_scaling.json")
+    out_dir = os.path.join("results", "details", f"{stem}_margin_scaling_outputs")
+    summary = os.path.join("results", f"{stem}_margin_scaling.json")
     os.makedirs(out_dir, exist_ok=True)
     for path in (summary, os.path.join(out_dir, os.path.basename(summary))):
         with open(path, "w", encoding="utf-8") as f:

@@ -142,6 +142,24 @@ def validate_unified_scorer() -> None:
             probability(artifact["systems"][system][metric], f"unified.{system}.{metric}")
 
 
+def validate_revision3() -> None:
+    density = load_json("results/anti_atom_density.json")
+    require(set(density["store_sweep"]) == {"counterfact", "zsre"}, "Fallback sweep must cover both datasets")
+    require(set(density["local_density"]) == {"competing", "similar", "restated"}, "Local-density study is incomplete")
+    for name in ("counterfact", "zsre", "counterfact_bge", "zsre_bge"):
+        sweep = load_json(f"results/{name}_margin_scaling.json")
+        require(len(sweep["orderings"]) == 4, f"{name}: margin sweep must report four orderings")
+    factorial = load_json("results/key_gate_factorial.json")
+    require(len(factorial["cells"]) == 6, "Key/gate study must have three key spaces and two gates")
+    margin = load_json("results/counterfact_unified_gpt2_margin.json")
+    require(margin["gate"] == "margin" and margin["records"] == 500, "Table 6 margin column must cover 500 records")
+    base = load_json("results/counterfact_unified_gpt2.json")["systems"]["base"]
+    for metric in ("efficacy_score", "paraphrase_score", "neighborhood_score"):
+        require(margin["systems"]["base"][metric] == base[metric], "Both Table 6 runs must share the unedited scores")
+    load_json("results/certificate_utility.json")
+    load_json("results/update_recency_sweep.json")
+
+
 def main() -> None:
     validators = (
         validate_calibration,
@@ -154,6 +172,7 @@ def main() -> None:
         validate_failure_analysis,
         validate_abstention,
         validate_unified_scorer,
+        validate_revision3,
     )
     for validator in validators:
         validator()

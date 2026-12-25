@@ -108,7 +108,7 @@ The CounterFact scripts download the official dataset to `data/counterfact.json`
 ### 3. Automated Test Suite & Artifact Validation
 
 #### Running Unit & Theory Tests
-The repository includes a comprehensive 129-test suite covering analytical bounds, exact cancellations, dynamic memory buffers, tri-space gating, threshold calibration, and estimators:
+The repository includes a comprehensive 138-test suite covering analytical bounds, exact cancellations, dynamic memory buffers, tri-space gating, threshold calibration, and estimators:
 
 ```bash
 # Run all unit, theoretical, and architectural tests
@@ -166,6 +166,22 @@ python src/atom_space_unlearning_engine.py                   # R1.1: now records
 ```
 
 `paper/main_revision1.tex` is the first-revision manuscript; `paper/main_diff_round2.pdf` marks the second-round changes against it.
+
+## 🔁 Third-Revision Experiments
+
+```
+python src/anti_atom_density.py              # R7.1-2, R5.3: when an anti-atom triggers fallback (Z_o < 2a), store size and local density
+python src/certificate_utility.py            # R5.2, R7.4: certified k on MiniLM embeddings; insertion radius as a collision warning
+python src/margin_gate_scaling.py --dataset counterfact --orderings 3    # R5.1: store sizes, four orderings
+python src/margin_gate_scaling.py --dataset zsre --orderings 3           # R7.6: second dataset
+python src/margin_gate_scaling.py --dataset counterfact --orderings 3 --encoder BAAI/bge-base-en-v1.5   # R7.6: second encoder
+python src/margin_gate_scaling.py --dataset zsre --orderings 3 --encoder BAAI/bge-base-en-v1.5
+python src/counterfact_unified_editors.py --model gpt2 --gate margin     # R5.1: rank-margin gate in the Table 6 scorer
+python src/key_gate_factorial.py             # R7.5: key space and gating rule varied separately
+python src/update_recency_sweep.py           # R7.7: append-only updating against recency weight
+```
+
+`paper/main_revision2.tex` is the second-revision manuscript; `paper/main_diff_round3.pdf` marks the third-round changes against it.
 
 ## 📊 Summary of Experimental Results
 

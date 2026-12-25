@@ -18,27 +18,27 @@ Elsevier B.V.
 
 \textbf{Date:} \today
 
-\textbf{Subject:} Second revision of manuscript KNOSYS-D-26-21176, \emph{``Reads over Atom Spaces: A Mathematical View of Context, Retrieval, and Parameter Routing in Language Models''}
+\textbf{Subject:} Third revision of manuscript KNOSYS-D-26-21176, \emph{``Reads over Atom Spaces: A Mathematical View of Context, Retrieval, and Parameter Routing in Language Models''}
 
 \vspace{0.5em}
 Dear Editor-in-Chief,
 
-I am pleased to submit the second revision of the above-titled article. I thank you and the reviewers for the further round of review. A point-by-point response is provided as a separate file. Changes made in this round are marked in blue in the revised manuscript, and a separate file marks them against the first revision.
+I am pleased to submit the third revision of the above-titled article. I am grateful to you and the reviewers for giving part of your holiday time to this further round of review. A point-by-point response is provided as a separate file. Changes made in this round are marked in blue in the revised manuscript, and a separate file marks them against the second revision.
 
-\section*{Summary of the second revision}
+\section*{Summary of the third revision}
 
-Reviewer~1 recommended minor revision and raised three specific points. All three identified real problems, and each has been corrected.
+Reviewer~5 recommended minor revision with four suggestions, and all four have been followed. Reviewer~7 raised seven points. One of them identified an incorrect statement, and the others asked for wider evidence or more careful wording. The main changes are the following.
 \begin{enumerate}[leftmargin=*]
-\item \textbf{What triggers fallback after an anti-atom.} The previous text described the anti-atom's attenuated read as an abstention, although its argmax equals that of deletion. The revision makes the decision rule explicit. A fallback is triggered by a test on the read's net signed mass, the same rule the null-atom router already uses, and not by the attenuation itself. Proposition~5 now states this mass, which is $1$ after deletion and close to $0$ after an anti-atom. The experiment now records it: the test answers from memory on all five deleted records and falls back on all five anti-atom queries.
-\item \textbf{Paraphrase score versus activation.} The statement that the read's paraphrase score is capped by its activation rate was incorrect, since unfired queries keep the unedited model's score. A new per-query analysis gives the exact split. Of the 62.6\% score, 49.7 points come from fired queries and 12.9 from unfired ones, which match the unedited model on every query. The bound is now stated for argmax accuracy, where it does hold.
-\item \textbf{An inconsistency between Table~7 and Figure~1.} Table~7 carried values from an earlier run of the routing sweep. It now uses the committed result file from which Figure~1 is drawn. No conclusion changes.
+\item \textbf{Retraction by an anti-atom.} The previous version stated that an anti-atom causes a fallback whatever else is in the store. This was wrong. The revision proves the necessary and sufficient condition and tests it on two datasets. It shows where the fallback fails (equally close competing records, and large stores) and how the second case can be repaired.
+\item \textbf{The rank-margin gate.} It is now included in the common-scorer comparison, reported in full for stores of up to 10,000 records, and tested with a second encoder and a second dataset. The advantage holds for the second encoder. On the second dataset the outcome is mixed, and the paper says so.
+\item \textbf{Comparison with GRACE.} A controlled experiment separates the key space from the gating rule. Both matter, and the earlier causal statement has been corrected.
+\item \textbf{Certificates and updating.} The truncation certificate is measured on real embeddings, and the insertion certificate is shown to work as a warning of key collisions. The claim that updating requires retraction has been withdrawn after a sweep of the recency weight.
+\item \textbf{Positioning.} A new section relates the constructions to known results, and repeated caveats are collected in the Introduction and the Limitations.
 \end{enumerate}
-
-Reviewer~4 questioned the novelty of the framework, its operational relevance, and the size of its empirical gains. The response answers each point. In reply to the concern that the manuscript has no operational knowledge component, the revision adds a short section (Section~7.2, Table~12). It sets out the paper's results as operations on an external knowledge store: inserting, deciding relevance, abstaining, retracting, updating, and reading. For each operation it gives the rule that governs it and the evidence and measured failure mode in the paper. The section summarizes reported results and introduces no new claims.
 
 \section*{Contribution}
 
-The paper does not propose a new editing method, and the manuscript says so. Its contribution is analytical and empirical. Operations on the reference measure of a single read operator express abstention, retraction, and calibrated relevance for context, external memory, and parameter experts on one footing. From these follow exact results: the activation threshold as the limit of a null atom, anti-atom as deletion plus a null mass, and a satisfiable insertion certificate. On CounterFact, the paper locates the gap between retrieval and activation in the relevance statistic rather than in retrieval itself. A rank-margin gate reaches 70.8\% paraphrase activation at 7.0\% false activation, against 53.2\% at 16.1\% for the calibrated absolute threshold. The paper also compares the gated read, a rank-one parametric update, and GRACE under one scorer. I believe this kind of precise account of what reads over knowledge stores can guarantee, together with the measured operating points, is relevant to the readership of \emph{Knowledge-Based Systems}.
+The contribution is analytical and empirical. Operations on the reference measure of a single read operator express abstention, retraction, and calibrated relevance for context, external memory, and parameter experts on one footing. From these follow the activation threshold as the limit of a null atom, anti-atom as deletion plus a null mass with an exact fallback condition, and a satisfiable insertion certificate. On CounterFact, the paper locates the gap between retrieval and activation in the relevance statistic rather than in retrieval itself. A rank-margin gate reaches 70.8\% paraphrase activation at 7.0\% false activation, against 53.2\% at 16.1\% for the calibrated absolute threshold. I believe that a precise account of what reads over knowledge stores can guarantee, with measured operating points and failure conditions, is relevant to the readership of \emph{Knowledge-Based Systems}.
 
 \section*{Ongoing work}
 

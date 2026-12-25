@@ -1,0 +1,103 @@
+{
+  "model": "gpt2",
+  "records": 500,
+  "gate": "margin",
+  "theta": 0.10250000000000001,
+  "lambda_read": 0.6,
+  "temperature": 0.07,
+  "scorer": "counterfact_grace_benchmark.evaluate_record",
+  "lambda_calibration": null,
+  "systems": {
+    "base": {
+      "num_records": 500,
+      "efficacy_score": 0.252,
+      "canonical_argmax_accuracy": 0.004,
+      "rewrite_activation_rate": 0.0,
+      "paraphrase_score": 0.281,
+      "paraphrase_argmax_accuracy": 0.0,
+      "paraphrase_activation_rate": 0.0,
+      "neighborhood_score": 0.713,
+      "neighborhood_false_activation_rate": 0.0,
+      "ci_95": {
+        "efficacy_success": [
+          0.214,
+          0.292
+        ],
+        "canonical_argmax_correct": [
+          0.0,
+          0.01
+        ],
+        "rewrite_fired": [
+          0.0,
+          0.0
+        ],
+        "paraphrase_success_rate": [
+          0.246,
+          0.315
+        ],
+        "paraphrase_argmax_rate": [
+          0.0,
+          0.0
+        ],
+        "paraphrase_fired_rate": [
+          0.0,
+          0.0
+        ],
+        "neighborhood_success_rate": [
+          0.678,
+          0.748
+        ],
+        "neighborhood_fired_rate": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "read": {
+      "num_records": 500,
+      "efficacy_score": 0.994,
+      "canonical_argmax_accuracy": 0.988,
+      "rewrite_activation_rate": 0.992,
+      "paraphrase_score": 0.714,
+      "paraphrase_argmax_accuracy": 0.509,
+      "paraphrase_activation_rate": 0.713,
+      "neighborhood_score": 0.694,
+      "neighborhood_false_activation_rate": 0.07,
+      "ci_95": {
+        "efficacy_success": [
+          0.986,
+          1.0
+        ],
+        "canonical_argmax_correct": [
+          0.978,
+          0.996
+        ],
+        "rewrite_fired": [
+          0.984,
+          0.998
+        ],
+        "paraphrase_success_rate": [
+          0.682975,
+          0.745
+        ],
+        "paraphrase_argmax_rate": [
+          0.475,
+          0.543
+        ],
+        "paraphrase_fired_rate": [
+          0.682,
+          0.743
+        ],
+        "neighborhood_success_rate": [
+          0.658,
+          0.729
+        ],
+        "neighborhood_fired_rate": [
+          0.054,
+          0.089
+        ]
+      },
+      "control_text_activation_rate": 0.0
+    }
+  }
+}

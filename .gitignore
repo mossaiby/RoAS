@@ -1,5 +1,5 @@
 data/counterfact.json
-data/*_minilm_embeddings.npz
+data/*_embeddings.npz
 data/zsre_mem_eval.jsonl
 
 # =============================================================================

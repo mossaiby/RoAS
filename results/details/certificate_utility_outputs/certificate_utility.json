@@ -1,0 +1,649 @@
+{
+  "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+  "values": "unit-norm GPT-2 token embeddings of the targets",
+  "queries_per_cell": 300,
+  "truncation": [
+    {
+      "N": 500,
+      "query_type": "rewrite",
+      "by_tau": {
+        "0.05": {
+          "0.01": {
+            "certified_mean": 1.8,
+            "certified_median": 1.0,
+            "certified_fraction": 0.0036,
+            "measured_mean": 1.0766666666666667,
+            "measured_median": 1.0
+          },
+          "0.05": {
+            "certified_mean": 1.0166666666666666,
+            "certified_median": 1.0,
+            "certified_fraction": 0.002033333333333333,
+            "measured_mean": 1.0066666666666666,
+            "measured_median": 1.0
+          },
+          "0.1": {
+            "certified_mean": 1.0066666666666666,
+            "certified_median": 1.0,
+            "certified_fraction": 0.002013333333333333,
+            "measured_mean": 1.0066666666666666,
+            "measured_median": 1.0
+          }
+        },
+        "0.07": {
+          "0.01": {
+            "certified_mean": 92.25333333333333,
+            "certified_median": 71.0,
+            "certified_fraction": 0.18450666666666665,
+            "measured_mean": 32.336666666666666,
+            "measured_median": 9.0
+          },
+          "0.05": {
+            "certified_mean": 12.153333333333334,
+            "certified_median": 1.0,
+            "certified_fraction": 0.024306666666666667,
+            "measured_mean": 2.63,
+            "measured_median": 1.0
+          },
+          "0.1": {
+            "certified_mean": 4.056666666666667,
+            "certified_median": 1.0,
+            "certified_fraction": 0.008113333333333334,
+            "measured_mean": 1.1333333333333333,
+            "measured_median": 1.0
+          }
+        },
+        "0.1": {
+          "0.01": {
+            "certified_mean": 425.48333333333335,
+            "certified_median": 427.0,
+            "certified_fraction": 0.8509666666666666,
+            "measured_mean": 344.9433333333333,
+            "measured_median": 345.5
+          },
+          "0.05": {
+            "certified_mean": 285.27,
+            "certified_median": 288.5,
+            "certified_fraction": 0.5705399999999999,
+            "measured_mean": 130.81,
+            "measured_median": 127.5
+          },
+          "0.1": {
+            "certified_mean": 188.51,
+            "certified_median": 191.0,
+            "certified_fraction": 0.37701999999999997,
+            "measured_mean": 45.35333333333333,
+            "measured_median": 37.5
+          }
+        }
+      }
+    },
+    {
+      "N": 500,
+      "query_type": "paraphrase",
+      "by_tau": {
+        "0.05": {
+          "0.01": {
+            "certified_mean": 227.49,
+            "certified_median": 255.0,
+            "certified_fraction": 0.45498,
+            "measured_mean": 135.34666666666666,
+            "measured_median": 146.5
+          },
+          "0.05": {
+            "certified_mean": 114.92333333333333,
+            "certified_median": 97.5,
+            "certified_fraction": 0.22984666666666667,
+            "measured_mean": 35.82333333333333,
+            "measured_median": 23.0
+          },
+          "0.1": {
+            "certified_mean": 73.48666666666666,
+            "certified_median": 41.5,
+            "certified_fraction": 0.14697333333333332,
+            "measured_mean": 13.493333333333334,
+            "measured_median": 5.0
+          }
+        },
+        "0.07": {
+          "0.01": {
+            "certified_mean": 414.59,
+            "certified_median": 434.0,
+            "certified_fraction": 0.8291799999999999,
+            "measured_mean": 310.14666666666665,
+            "measured_median": 328.0
+          },
+          "0.05": {
+            "certified_mean": 297.77,
+            "certified_median": 326.5,
+            "certified_fraction": 0.59554,
+            "measured_mean": 124.94333333333333,
+            "measured_median": 137.0
+          },
+          "0.1": {
+            "certified_mean": 226.80666666666667,
+            "certified_median": 255.0,
+            "certified_fraction": 0.45361333333333337,
+            "measured_mean": 56.72,
+            "measured_median": 60.0
+          }
+        },
+        "0.1": {
+          "0.01": {
+            "certified_mean": 476.05,
+            "certified_median": 477.0,
+            "certified_fraction": 0.9521000000000001,
+            "measured_mean": 399.61333333333334,
+            "measured_median": 401.0
+          },
+          "0.05": {
+            "certified_mean": 420.06,
+            "certified_median": 424.0,
+            "certified_fraction": 0.84012,
+            "measured_mean": 211.33666666666667,
+            "measured_median": 214.5
+          },
+          "0.1": {
+            "certified_mean": 371.16333333333336,
+            "certified_median": 377.0,
+            "certified_fraction": 0.7423266666666667,
+            "measured_mean": 112.43333333333334,
+            "measured_median": 114.0
+          }
+        }
+      }
+    },
+    {
+      "N": 2000,
+      "query_type": "rewrite",
+      "by_tau": {
+        "0.05": {
+          "0.01": {
+            "certified_mean": 26.766666666666666,
+            "certified_median": 1.0,
+            "certified_fraction": 0.013383333333333332,
+            "measured_mean": 6.713333333333333,
+            "measured_median": 1.0
+          },
+          "0.05": {
+            "certified_mean": 2.796666666666667,
+            "certified_median": 1.0,
+            "certified_fraction": 0.0013983333333333335,
+            "measured_mean": 1.18,
+            "measured_median": 1.0
+          },
+          "0.1": {
+            "certified_mean": 1.3666666666666667,
+            "certified_median": 1.0,
+            "certified_fraction": 0.0006833333333333333,
+            "measured_mean": 1.03,
+            "measured_median": 1.0
+          }
+        },
+        "0.07": {
+          "0.01": {
+            "certified_mean": 938.05,
+            "certified_median": 949.0,
+            "certified_fraction": 0.46902499999999997,
+            "measured_mean": 511.37,
+            "measured_median": 475.0
+          },
+          "0.05": {
+            "certified_mean": 288.78,
+            "certified_median": 201.5,
+            "certified_fraction": 0.14439,
+            "measured_mean": 67.67333333333333,
+            "measured_median": 7.5
+          },
+          "0.1": {
+            "certified_mean": 120.09,
+            "certified_median": 34.0,
+            "certified_fraction": 0.060045,
+            "measured_mean": 14.713333333333333,
+            "measured_median": 1.0
+          }
+        },
+        "0.1": {
+          "0.01": {
+            "certified_mean": 1841.79,
+            "certified_median": 1847.0,
+            "certified_fraction": 0.920895,
+            "measured_mean": 1545.3566666666666,
+            "measured_median": 1553.0
+          },
+          "0.05": {
+            "certified_mean": 1502.2233333333334,
+            "certified_median": 1513.5,
+            "certified_fraction": 0.7511116666666667,
+            "measured_mean": 810.8133333333334,
+            "measured_median": 811.5
+          },
+          "0.1": {
+            "certified_mean": 1225.12,
+            "certified_median": 1233.5,
+            "certified_fraction": 0.61256,
+            "measured_mean": 419.79333333333335,
+            "measured_median": 417.0
+          }
+        }
+      }
+    },
+    {
+      "N": 2000,
+      "query_type": "paraphrase",
+      "by_tau": {
+        "0.05": {
+          "0.01": {
+            "certified_mean": 1102.9866666666667,
+            "certified_median": 1244.5,
+            "certified_fraction": 0.5514933333333334,
+            "measured_mean": 647.2866666666666,
+            "measured_median": 724.5
+          },
+          "0.05": {
+            "certified_mean": 623.14,
+            "certified_median": 657.0,
+            "certified_fraction": 0.31157,
+            "measured_mean": 171.05333333333334,
+            "measured_median": 160.0
+          },
+          "0.1": {
+            "certified_mean": 421.8433333333333,
+            "certified_median": 393.0,
+            "certified_fraction": 0.21092166666666665,
+            "measured_mean": 60.25333333333333,
+            "measured_median": 48.0
+          }
+        },
+        "0.07": {
+          "0.01": {
+            "certified_mean": 1732.2366666666667,
+            "certified_median": 1771.5,
+            "certified_fraction": 0.8661183333333333,
+            "measured_mean": 1263.37,
+            "measured_median": 1299.0
+          },
+          "0.05": {
+            "certified_mean": 1326.62,
+            "certified_median": 1404.5,
+            "certified_fraction": 0.66331,
+            "measured_mean": 491.49333333333334,
+            "measured_median": 508.0
+          },
+          "0.1": {
+            "certified_mean": 1058.36,
+            "certified_median": 1144.0,
+            "certified_fraction": 0.52918,
+            "measured_mean": 209.83666666666667,
+            "measured_median": 207.0
+          }
+        },
+        "0.1": {
+          "0.01": {
+            "certified_mean": 1910.35,
+            "certified_median": 1913.0,
+            "certified_fraction": 0.955175,
+            "measured_mean": 1563.0433333333333,
+            "measured_median": 1572.5
+          },
+          "0.05": {
+            "certified_mean": 1702.6466666666668,
+            "certified_median": 1708.0,
+            "certified_fraction": 0.8513233333333334,
+            "measured_mean": 751.2733333333333,
+            "measured_median": 751.5
+          },
+          "0.1": {
+            "certified_mean": 1519.7233333333334,
+            "certified_median": 1530.0,
+            "certified_fraction": 0.7598616666666667,
+            "measured_mean": 352.79,
+            "measured_median": 343.5
+          }
+        }
+      }
+    },
+    {
+      "N": 10000,
+      "query_type": "rewrite",
+      "by_tau": {
+        "0.05": {
+          "0.01": {
+            "certified_mean": 669.48,
+            "certified_median": 248.0,
+            "certified_fraction": 0.06694800000000001,
+            "measured_mean": 224.55333333333334,
+            "measured_median": 17.5
+          },
+          "0.05": {
+            "certified_mean": 109.21333333333334,
+            "certified_median": 1.0,
+            "certified_fraction": 0.010921333333333333,
+            "measured_mean": 18.19,
+            "measured_median": 1.0
+          },
+          "0.1": {
+            "certified_mean": 39.67333333333333,
+            "certified_median": 1.0,
+            "certified_fraction": 0.003967333333333333,
+            "measured_mean": 3.7133333333333334,
+            "measured_median": 1.0
+          }
+        },
+        "0.07": {
+          "0.01": {
+            "certified_mean": 7133.036666666667,
+            "certified_median": 7347.5,
+            "certified_fraction": 0.7133036666666667,
+            "measured_mean": 4853.893333333333,
+            "measured_median": 5119.5
+          },
+          "0.05": {
+            "certified_mean": 3942.173333333333,
+            "certified_median": 4106.5,
+            "certified_fraction": 0.3942173333333333,
+            "measured_mean": 1374.41,
+            "measured_median": 1384.0
+          },
+          "0.1": {
+            "certified_mean": 2413.1266666666666,
+            "certified_median": 2393.5,
+            "certified_fraction": 0.24131266666666665,
+            "measured_mean": 446.35,
+            "measured_median": 347.5
+          }
+        },
+        "0.1": {
+          "0.01": {
+            "certified_mean": 9420.473333333333,
+            "certified_median": 9451.0,
+            "certified_fraction": 0.9420473333333333,
+            "measured_mean": 7627.306666666666,
+            "measured_median": 7664.5
+          },
+          "0.05": {
+            "certified_mean": 8136.736666666667,
+            "certified_median": 8222.0,
+            "certified_fraction": 0.8136736666666666,
+            "measured_mean": 3729.73,
+            "measured_median": 3797.5
+          },
+          "0.1": {
+            "certified_mean": 7043.713333333333,
+            "certified_median": 7181.5,
+            "certified_fraction": 0.7043713333333333,
+            "measured_mean": 1848.7366666666667,
+            "measured_median": 1870.0
+          }
+        }
+      }
+    },
+    {
+      "N": 10000,
+      "query_type": "paraphrase",
+      "by_tau": {
+        "0.05": {
+          "0.01": {
+            "certified_mean": 6537.743333333333,
+            "certified_median": 7161.0,
+            "certified_fraction": 0.6537743333333332,
+            "measured_mean": 3768.46,
+            "measured_median": 4079.5
+          },
+          "0.05": {
+            "certified_mean": 4062.9333333333334,
+            "certified_median": 4422.0,
+            "certified_fraction": 0.40629333333333334,
+            "measured_mean": 971.08,
+            "measured_median": 922.5
+          },
+          "0.1": {
+            "certified_mean": 2893.7066666666665,
+            "certified_median": 3084.0,
+            "certified_fraction": 0.28937066666666666,
+            "measured_mean": 307.49,
+            "measured_median": 257.0
+          }
+        },
+        "0.07": {
+          "0.01": {
+            "certified_mean": 8895.99,
+            "certified_median": 9019.0,
+            "certified_fraction": 0.889599,
+            "measured_mean": 6348.8966666666665,
+            "measured_median": 6417.0
+          },
+          "0.05": {
+            "certified_mean": 7105.213333333333,
+            "certified_median": 7326.5,
+            "certified_fraction": 0.7105213333333333,
+            "measured_mean": 2329.13,
+            "measured_median": 2319.0
+          },
+          "0.1": {
+            "certified_mean": 5849.996666666667,
+            "certified_median": 6097.5,
+            "certified_fraction": 0.5849996666666667,
+            "measured_mean": 892.71,
+            "measured_median": 845.5
+          }
+        },
+        "0.1": {
+          "0.01": {
+            "certified_mean": 9567.243333333334,
+            "certified_median": 9580.0,
+            "certified_fraction": 0.9567243333333334,
+            "measured_mean": 7770.51,
+            "measured_median": 7793.5
+          },
+          "0.05": {
+            "certified_mean": 8564.036666666667,
+            "certified_median": 8613.0,
+            "certified_fraction": 0.8564036666666667,
+            "measured_mean": 3547.8966666666665,
+            "measured_median": 3605.0
+          },
+          "0.1": {
+            "certified_mean": 7675.676666666666,
+            "certified_median": 7753.0,
+            "certified_fraction": 0.7675676666666666,
+            "measured_mean": 1514.9333333333334,
+            "measured_median": 1354.0
+          }
+        }
+      }
+    }
+  ],
+  "screening": {
+    "counterfact": [
+      {
+        "N": 500,
+        "wrong_rate": {
+          "mean": 0.09799999999999999,
+          "std": 0.00818535277187245
+        },
+        "auc_radius": {
+          "mean": 0.6589773870319386,
+          "std": 0.017234106391308082
+        },
+        "auc_max_key_cosine": {
+          "mean": 0.5743543740214334,
+          "std": 0.0381164722645517
+        },
+        "wrong_rate_lowest_decile": {
+          "mean": 0.18999999999999997,
+          "std": 0.05196152422706632
+        },
+        "wrong_rate_rest": {
+          "mean": 0.08777777777777777,
+          "std": 0.00618640484758891
+        },
+        "share_of_errors_in_lowest_decile": {
+          "mean": 0.19254376205310786,
+          "std": 0.044613102941564356
+        },
+        "median_radius": {
+          "mean": 0.4025765061378479,
+          "std": 0.007269723059083532
+        }
+      },
+      {
+        "N": 2000,
+        "wrong_rate": {
+          "mean": 0.14416666666666667,
+          "std": 0.006394985014316548
+        },
+        "auc_radius": {
+          "mean": 0.6499660254851937,
+          "std": 0.0071684026344997695
+        },
+        "auc_max_key_cosine": {
+          "mean": 0.5830712769712458,
+          "std": 0.005759694294375383
+        },
+        "wrong_rate_lowest_decile": {
+          "mean": 0.3075,
+          "std": 0.010000000000000009
+        },
+        "wrong_rate_rest": {
+          "mean": 0.1260185185185185,
+          "std": 0.006540079032003816
+        },
+        "share_of_errors_in_lowest_decile": {
+          "mean": 0.21345541140718438,
+          "std": 0.0077623530229329225
+        },
+        "median_radius": {
+          "mean": 0.3683839738368988,
+          "std": 0.0023879378234716773
+        }
+      },
+      {
+        "N": 10000,
+        "wrong_rate": {
+          "mean": 0.23605,
+          "std": 0.0010851267207105278
+        },
+        "auc_radius": {
+          "mean": 0.6632754262742159,
+          "std": 0.004720291676234569
+        },
+        "auc_max_key_cosine": {
+          "mean": 0.6110718788379005,
+          "std": 0.006755526787487251
+        },
+        "wrong_rate_lowest_decile": {
+          "mean": 0.5431666666666667,
+          "std": 0.018790511790085243
+        },
+        "wrong_rate_rest": {
+          "mean": 0.20192592592592593,
+          "std": 0.0015578686505961592
+        },
+        "share_of_errors_in_lowest_decile": {
+          "mean": 0.2300934067665064,
+          "std": 0.007289281715851203
+        },
+        "median_radius": {
+          "mean": 0.32502783338228863,
+          "std": 0.000718139589250006
+        }
+      }
+    ],
+    "zsre": [
+      {
+        "N": 500,
+        "wrong_rate": {
+          "mean": 0.028666666666666663,
+          "std": 0.0011547005383792507
+        },
+        "auc_radius": {
+          "mean": 0.9407277506055666,
+          "std": 0.042944986013463964
+        },
+        "auc_max_key_cosine": {
+          "mean": 0.9189285461755871,
+          "std": 0.06616008665581012
+        },
+        "wrong_rate_lowest_decile": {
+          "mean": 0.2333333333333333,
+          "std": 0.023094010767585035
+        },
+        "wrong_rate_rest": {
+          "mean": 0.005925925925925926,
+          "std": 0.0033945005147821036
+        },
+        "share_of_errors_in_lowest_decile": {
+          "mean": 0.8158730158730158,
+          "std": 0.10105266058664769
+        },
+        "median_radius": {
+          "mean": 0.39019546906153363,
+          "std": 0.00033427616160666164
+        }
+      },
+      {
+        "N": 2000,
+        "wrong_rate": {
+          "mean": 0.11433333333333333,
+          "std": 0.006027713773341706
+        },
+        "auc_radius": {
+          "mean": 0.9313799432842934,
+          "std": 0.0009097075701073678
+        },
+        "auc_max_key_cosine": {
+          "mean": 0.9108212012998554,
+          "std": 0.010191498142475237
+        },
+        "wrong_rate_lowest_decile": {
+          "mean": 0.6683333333333333,
+          "std": 0.0425245027405769
+        },
+        "wrong_rate_rest": {
+          "mean": 0.05277777777777778,
+          "std": 0.005357583756107195
+        },
+        "share_of_errors_in_lowest_decile": {
+          "mean": 0.5848094471282878,
+          "std": 0.0299986843405224
+        },
+        "median_radius": {
+          "mean": 0.3395648201306661,
+          "std": 0.001489098841306727
+        }
+      },
+      {
+        "N": 9000,
+        "wrong_rate": {
+          "mean": 0.30633333333333335,
+          "std": 0.004222222222222206
+        },
+        "auc_radius": {
+          "mean": 0.906576239794603,
+          "std": 0.002514443050838921
+        },
+        "auc_max_key_cosine": {
+          "mean": 0.8610614834129008,
+          "std": 0.005089644367299912
+        },
+        "wrong_rate_lowest_decile": {
+          "mean": 0.9485185185185184,
+          "std": 0.008413197549333729
+        },
+        "wrong_rate_rest": {
+          "mean": 0.23497942386831275,
+          "std": 0.003771667238646773
+        },
+        "share_of_errors_in_lowest_decile": {
+          "mean": 0.30965043449225377,
+          "std": 0.0016202707598961766
+        },
+        "median_radius": {
+          "mean": 0.23796340823173523,
+          "std": 0.0005650053119407745
+        }
+      }
+    ]
+  }
+}
